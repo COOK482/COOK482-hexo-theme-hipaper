@@ -169,3 +169,10 @@ Hipaper is under the MIT license. See the [LICENSE](https://github.com/iTimeTrav
 [Hexo]: https://hexo.io/
 [Fancybox]: http://fancyapps.com/fancybox/
 [Font Awesome]: http://fontawesome.io/
+
+## COOK482 publishing
+
+The [COOK482 Pages workflow](https://github.com/COOK482/COOK482.github.io/actions/workflows/publish.yml)
+checks out this fork's `main` branch as `themes/hipaper`. Pushes to `main`
+trigger a site rebuild. The [site's Hexo dependencies](https://github.com/COOK482/COOK482_source/tree/main/hexo)
+include the JSON content generator used by Hipaper's search.
